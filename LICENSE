@@ -1,0 +1,50 @@
+STDP — Associative Synaptic Plasticity
+Ephys Research Lab
+
+LICENSING NOTICE — SCOPE-LIMITED / RELEASE CLEARANCE PENDING
+
+Upon adoption by the copyright holder, the following terms apply to the
+original material for which the copyright holder has the necessary rights.
+This notice does not authorize distribution of the complete application
+while the outstanding source-provenance and rights checks remain unresolved.
+
+1. ORIGINAL SOFTWARE
+
+PolyForm Noncommercial License 1.0.0
+SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+Required Notice: Copyright (c) 2026 Jorge Ramírez-Franco (https://github.com/JRamirez-F/STDP)
+
+The original, independently authored software, to the extent that the
+licensor holds the necessary rights, is licensed under the unmodified
+PolyForm Noncommercial License 1.0.0, incorporated by reference:
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+2. ORIGINAL DOCUMENTATION AND ARTWORK
+
+Original documentation and independently authored illustrations, to the
+extent that the licensor holds the necessary rights, are licensed under
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Attribution: Jorge Ramírez-Franco — Ephys Research Lab, STDP.
+
+3. THIRD-PARTY MATERIAL AND UNRESOLVED PROVENANCE
+
+Third-party material retains its applicable license and notices. No new
+license is granted over material for which the project does not hold rights.
+No noncommercial restriction is imposed by this notice on third-party material
+already licensed under terms permitting commercial use.
+
+The published mathematical models and their authors are credited in
+REFERENCES.md and ATTRIBUTION.md. The upstream Graupner implementation is GPLv3;
+this notice does not relicense it. The development records describe a separate
+equation-based Graupner–Brunel implementation. Source-level clearance for the
+Clopath recurrence, the historical Pospischil-based AP implementation, any
+reference-derived data and underlying artwork remains subject to verification.
+If protected upstream code has been incorporated or translated, its applicable
+license or explicit permission must be obtained and respected before release.
+
+See docs/LICENSE_STATUS.md for the outstanding review. Keep the complete
+application in private staging until these conditions are resolved.
+
+Prior license grants, where applicable, are not revoked by this notice.
