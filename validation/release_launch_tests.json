@@ -1,0 +1,21 @@
+{
+  "file": {
+    "pass": false,
+    "message": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/sp_release/Ephys_Synaptic_Plasticity_SP_A09_9.html\nCall log:\n  - navigating to \"file:///tmp/sp_release/Ephys_Synaptic_Plasticity_SP_A09_9.html\", waiting until \"load\"\n"
+  },
+  "http": {
+    "pass": false,
+    "message": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:41791/Ephys_Synaptic_Plasticity_SP_A09_9.html\nCall log:\n  - navigating to \"http://127.0.0.1:41791/Ephys_Synaptic_Plasticity_SP_A09_9.html\", waiting until \"load\"\n"
+  },
+  "Clopath": {
+    "valid": true,
+    "EPSP_mV": 4.189127563883915,
+    "EPSP_percent": 100
+  },
+  "fixed": {
+    "valid": true,
+    "EPSP_mV": 4.189127563883915,
+    "EPSP_percent": 100
+  },
+  "page_errors": []
+}

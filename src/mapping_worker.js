@@ -1,0 +1,5 @@
+// One independent preparation per job, shared scheduler with exact replay.
+onmessage=e=>{if(e.data.type!=='map')return;const {jobs}=e.data;let idx=0,lab,c,job;const total=jobs.length;
+function next(){if(idx===total){postMessage({type:'done'});return;}job=jobs[idx];c=makeProtocol(job.options);lab=makeLive(DATA,job.config);lab.schedule(c,'STDP mapping',0);pump();}
+function pump(){try{const until=performance.now()+35;while(lab.t<c.end&&performance.now()<until){if(!lab.runTo(c.end,4000))throw Error('Integration stopped');}if(lab.t>=c.end){lab.one();const row=mappingResult(c,lab.snapshot(true),job.options,job.config);row.replicate=job.replicate;postMessage({type:'row',row,index:++idx,total});setTimeout(next,0);}else{postMessage({type:'progress',index:idx,total,lag:job.options.lag,profile:job.config.profile,pattern:job.options.pattern,fraction:lab.t/c.end});setTimeout(pump,0);}}catch(e){postMessage({type:'error',message:String(e.stack||e)});}}
+try{next();}catch(e){postMessage({type:'error',message:String(e.stack||e)});}};

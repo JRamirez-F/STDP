@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+src/Ephys_Synaptic_Plasticity_SP_A09_9.html

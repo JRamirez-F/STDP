@@ -1,0 +1,161 @@
+{
+  "status": "SP_A08D_STREAM_SCREEN_PASS",
+  "rows": [
+    {
+      "id": "single_200",
+      "pass": true,
+      "errors": {
+        "roots_ms": 0,
+        "strength": 0,
+        "events": 0,
+        "measurements": 0,
+        "final_neuron": 0,
+        "replay": 0,
+        "steps": 0
+      },
+      "ap_count": 200,
+      "EPSP_A_percent": 74.72717987978318,
+      "EPSP_B_percent": 99.99999934608314,
+      "simulated_s": 57.911,
+      "elapsed_ms": 10415.599999999627,
+      "chunks": 349,
+      "steps": 6996440,
+      "ring_samples": 4096,
+      "results": {
+        "A": {
+          "U": 0.0908203125,
+          "D": 0.66796875,
+          "normalized_percent": 74.35809718643505,
+          "ci95_half_pp": 2.821709644374162,
+          "td_s": 2.22830425255271,
+          "tp_s": 0,
+          "calcium_jump_sum": 260.1730000000009
+        },
+        "B": {
+          "U": 0,
+          "D": 0,
+          "normalized_percent": 100,
+          "ci95_half_pp": 0,
+          "td_s": 0,
+          "tp_s": 0,
+          "calcium_jump_sum": 60.17300000000024
+        }
+      }
+    },
+    {
+      "id": "doublet_100",
+      "pass": true,
+      "errors": {
+        "roots_ms": 0,
+        "strength": 0,
+        "events": 0,
+        "measurements": 0,
+        "final_neuron": 0,
+        "replay": 0,
+        "steps": 0
+      },
+      "ap_count": 200,
+      "EPSP_A_percent": 139.96854018249152,
+      "EPSP_B_percent": 100.00000114510318,
+      "simulated_s": 37.9225,
+      "elapsed_ms": 6892.9000000003725,
+      "chunks": 220,
+      "steps": 4414900,
+      "ring_samples": 4096,
+      "results": {
+        "A": {
+          "U": 0.4697265625,
+          "D": 0.3779296875,
+          "normalized_percent": 140.375472952694,
+          "ci95_half_pp": 4.344147505846964,
+          "td_s": 2.1782686085158454,
+          "tp_s": 0.46972300714641835,
+          "calcium_jump_sum": 160.17300000000017
+        },
+        "B": {
+          "U": 0,
+          "D": 0,
+          "normalized_percent": 100,
+          "ci95_half_pp": 0,
+          "td_s": 0,
+          "tp_s": 0,
+          "calcium_jump_sum": 60.17300000000024
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "Optimized RK4 vs frozen solver",
+      "pass": true,
+      "errors": {
+        "roots_ms": 0,
+        "strength": 0,
+        "events": 0,
+        "measurements": 0,
+        "final_neuron": 0,
+        "replay": 0,
+        "steps": 0
+      }
+    },
+    {
+      "name": "Chunk size independence",
+      "pass": true,
+      "errors": {
+        "roots_ms": 0,
+        "strength": 0,
+        "events": 0,
+        "measurements": 0,
+        "final_neuron": 0,
+        "replay": 0,
+        "steps": 0
+      }
+    },
+    {
+      "name": "Bounded rolling voltage buffer",
+      "pass": true,
+      "samples": 4096
+    },
+    {
+      "name": "Worker pause preserves step counter",
+      "pass": true
+    }
+  ],
+  "elapsed_ms": 18175.10000000149,
+  "source_hashes": {
+    "run_sp_a01.py": "8a67ae0b3a09e183a4ed7b2ce8d5285c20cd938e6636945f70beb7010f88c74e",
+    "run_sp_a01d.py": "6237a2dc63a7d2ce23525783849786d68f555116bf6284f246e78392ed6481e5",
+    "run_sp_a02a.py": "d70d9553f5384f17ed61298977334b53a821f5f925c4201858ecf422515f491b",
+    "run_sp_a02b.py": "efdba62305c47dd4fd22914b39150366e1f131152dab3c3cfd2669e2e912bf57",
+    "run_sp_a02d.py": "41bf03fcc54423fc1ef2f306680476abbe89ed2e457a06144cd52e2b835249ca",
+    "run_sp_a01d3a.py": "5286af11ab4ac1b05607f4cbc3d608170100cd0ef79b4dc49cdcabacc742932a",
+    "run_sp_a03a.py": "d3fb2acea7a97555a7ec424d58e3c13b00c29b12e989ccb09db76e7f907c3aa0",
+    "run_sp_a01d3b.py": "4d23a9e009c7ddee9626bea43aff7d05fe3d3e3c0ed6f0924701f9b6d5b22144",
+    "run_sp_a03b.py": "dfe6bf1f3eaa02e0d01071b8732d473f38ce7305beb5011567352701eb080945",
+    "run_sp_a04a.py": "dac964d80c22b0d641eb90cdc96e4eb2130e80e467b0f394a9e3e78340b2d25b",
+    "run_sp_a04b.py": "7a173af6d6ccf097b3cdc6b076f4078a46cfa4530cb471038ce85b670a781803",
+    "run_sp_a05a.py": "6c3be775e85e80f1d36d3beebfd0536ffb711c9ebac99070a28987816c0c405b",
+    "run_sp_a05b.py": "ca70b850f1838ee1efc4dcd5d59173f01b297698ea339245a2bd6519eda7b497",
+    "run_sp_a06a.py": "cf6072c5d9f05645639e04835be79e30e3607cb495702ca44ff3e0f4a890204b",
+    "AP_sha256_LF": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43",
+    "frozen_engine.js": "5ba62d5ed8057f2490a008192fcfb22243a1f51338f8fdd5c061fdc6f0fd1cae",
+    "experiment.js": "79c37ba0b7049d16cccf94a7051740dc641f6afd62252bbd863520b552190abf",
+    "stream.js": "1a77cd8cb83a165d548f137508aab97de0f9fc39696b050df66fe9c71599582f",
+    "validate_stream.js": "77cc4394d63389c5578daf21d725e5769d7807349a3650b39f36ce01233747bc",
+    "worker.js": "a9a24703fc7d5a4a93b8a2552983e1b672a0bb4007eb535ebec21984a265e6d9"
+  },
+  "previous_elapsed_ms": 39209.800000000745,
+  "limitations": [
+    "Finite preprogrammed GB hippocampal protocols; arbitrary live command insertion and indefinite operation are not validated.",
+    "Unchanged timesteps; full closed-loop timestep convergence remains pending.",
+    "Live rolling display is bounded; protocol event and probe archives still grow with experiment size.",
+    "Performance is device-dependent; pause-test wall time is included in overall elapsed time."
+  ],
+  "browser": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "heartbeat_ticks": 231,
+    "max_heartbeat_gap_ms": 1000.4000000003725,
+    "wall_ms": 18185.099999999627,
+    "runner": "resumable_blob_worker"
+  }
+}

@@ -1,0 +1,13 @@
+import json,pathlib
+from playwright.sync_api import sync_playwright
+p=pathlib.Path(__file__).parent; out={};errors=[]
+with sync_playwright() as pw:
+ b=pw.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--disable-dev-shm-usage']);pg=b.new_page(viewport={'width':1920,'height':1080});pg.on('pageerror',lambda e:errors.append(str(e)));pg.on('dialog',lambda d:d.accept());pg.set_content((p/'Ephys_Synaptic_Plasticity_SP_A09_9.html').read_text());pg.wait_for_function('window.scopeView?.recorded_ms>150',timeout=20000)
+ out['boutons']=pg.evaluate('''() => ['A','B'].map(k=>[...document.querySelectorAll('#artPath'+k+' circle')].map(e=>[+e.getAttribute('cx'),+e.getAttribute('cy'),+e.getAttribute('r')]))''');assert [len(q) for q in out['boutons']]==[4,4];assert all(c[2]==2.5 for q in out['boutons'] for c in q)
+ pg.locator('.prep').screenshot(path=str(p/'rest.png'));pg.screenshot(path=str(p/'interface.png'))
+ for k in ['A','B']:
+  pg.click('#stim'+k);pg.wait_for_function(f"document.getElementById('artGlow{k}').getAnimations().some(a=>a.playState==='running')",timeout=5000);out['flash_'+k]=True;pg.locator('.prep').screenshot(path=str(p/f'active_{k}.png'));pg.wait_for_function('window.labState && !window.labState.busy',timeout=5000)
+ pg.click('#inject');pg.wait_for_function("document.getElementById('artGlowPost').getAnimations().some(a=>a.playState==='running')",timeout=5000);out['post_flash']=True;out['cable_flash']=pg.evaluate("document.getElementById('artCableSignal').getAnimations().some(a=>a.playState==='running')");pg.locator('.prep').screenshot(path=str(p/'active_post.png'));assert out['cable_flash'];assert pg.evaluate("document.getElementById('artTrace').getAttribute('d').length>100")
+ pg.wait_for_function('window.labState && !window.labState.busy',timeout=5000);pg.click('#reset');pg.wait_for_function('window.labState && window.labState.ap_count===0',timeout=5000);out['reset']=pg.evaluate("['artGlowA','artGlowB','artGlowPost','artCableSignal'].every(id=>document.getElementById(id).getAnimations().length===0)");assert out['reset'];
+ pg.evaluate("document.getElementById('mapSection').open=true");pg.fill('#mapCount','1');pg.fill('#mapLags','10');pg.click('#mapRun');pg.wait_for_function('mapRows.length===1 && !mapWorker',timeout=90000);assert pg.evaluate('mapRows[0].valid');pg.select_option('#speed','0');pg.locator('button[data-replay="0"]').click();pg.wait_for_function('window.replayResult',timeout=90000);out['short_replay']=pg.evaluate('window.replayResult.result');assert out['short_replay']['pass'];out['page_errors']=errors;assert not errors,errors;b.close()
+(p/'test_a099_results.json').write_text(json.dumps(out,indent=2));print(json.dumps(out,indent=2))

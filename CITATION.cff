@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this release and the original model and protocol publications listed in REFERENCES.md."
+title: "Associative Synaptic Plasticity — Ephys Research Lab"
+type: software
+authors:
+  - family-names: Ramírez-Franco
+    given-names: Jorge
+    affiliation: Universidad Complutense de Madrid
+version: 1.0.0-rc.1
+repository-code: "https://github.com/JRamirez-F/STDP"
+url: "https://jramirez-f.github.io/STDP/"

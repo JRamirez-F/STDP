@@ -1,0 +1,10 @@
+{
+  "manual_EPSP_mV": 4.189127563883915,
+  "manual_EPSP_valid": true,
+  "release_branding": true,
+  "page_errors": [],
+  "numerical_files_unchanged": true,
+  "test_mode": "Chromium set_content with actual Worker; hosted navigation pending",
+  "full_doublet_EPSP_percent": 139.96854018249152,
+  "full_doublet_detected_APs": 200
+}

@@ -1,0 +1,57 @@
+{
+  "1920": {
+    "viewport": 1920,
+    "main": 1920,
+    "science": [
+      1896,
+      1896
+    ],
+    "document": 1920
+  },
+  "1440": {
+    "viewport": 1440,
+    "main": 1440,
+    "science": [
+      1416,
+      1416
+    ],
+    "document": 1440
+  },
+  "390": {
+    "viewport": 390,
+    "main": 390,
+    "science": [
+      374,
+      374
+    ],
+    "document": 390
+  },
+  "short_replay": {
+    "pass": true,
+    "errors": {
+      "A_baseline_mV": 0,
+      "A_post_mV": 0,
+      "A_EPSP_percent": 0,
+      "A_projected_strength": 0,
+      "A_probes": 0,
+      "B_baseline_mV": 0,
+      "B_post_mV": 0,
+      "B_EPSP_percent": 0,
+      "B_projected_strength": 0,
+      "B_probes": 0,
+      "lags": 0,
+      "isi": 0
+    }
+  },
+  "page_errors": [],
+  "unchanged_sha256": {
+    "frozen_engine.js": "5ba62d5ed8057f2490a008192fcfb22243a1f51338f8fdd5c061fdc6f0fd1cae",
+    "live.js": "e0e3d79177ccd266de00e9bc4508edac5c7e851eea5798967810d01534f4389d",
+    "worker_live.js": "72d9fac5e7f1f0a7e2b1dbaac7a13702e63821ba2d430699c431b5a5151463a9",
+    "mapping.js": "1ee265f9844abc825d50f17922b7c6574acb9e0147ba91740055f5f008456caf",
+    "mapping_worker.js": "51f1f294dcef12f36786db24e3b81b39741891f1de1a547e1a14c9b833d2d8bc",
+    "recording.js": "40f09c43775cab3c93ae9f4f2eac00d0e4f09f67e413f288f05ad66620491781",
+    "cursor.js": "c7f579b9ce13e8a9e3bd61133a61eca5a0070c752073e2a7fecbf023b0667cb1",
+    "fixture.json": "4c2384be69f45beb85c1611e87ef89801db824309fe1ed3ff8d82ec4a66a8157"
+  }
+}

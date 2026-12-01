@@ -1,0 +1,86 @@
+{
+  "initial": {
+    "mode": "live",
+    "start": 0,
+    "end": 40000,
+    "span": 40000,
+    "y": [
+      -90,
+      60
+    ],
+    "samples": 1919,
+    "recorded_ms": 191.8,
+    "heldFirst": [],
+    "channelPoints": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "previousPoints": 0,
+    "protocols": []
+  },
+  "rolling": {
+    "mode": "live",
+    "start": 4354.4000000000015,
+    "end": 44354.4,
+    "span": 40000,
+    "y": [
+      -90,
+      60
+    ],
+    "samples": 443545,
+    "recorded_ms": 44354.4,
+    "heldFirst": [],
+    "channelPoints": [
+      1490,
+      1490,
+      1490,
+      1490
+    ],
+    "previousPoints": 0,
+    "protocols": []
+  },
+  "zoom": {
+    "mode": "live",
+    "start": 24354.4,
+    "end": 44354.4,
+    "span": 20000,
+    "y": [
+      -90,
+      60
+    ],
+    "samples": 443545,
+    "recorded_ms": 44354.4,
+    "heldFirst": [],
+    "channelPoints": [
+      1490,
+      1490,
+      1490,
+      1490
+    ],
+    "previousPoints": 0,
+    "protocols": []
+  },
+  "reset_live": true,
+  "documentation_link": true,
+  "map_result": true,
+  "replay": {
+    "pass": true,
+    "errors": {
+      "A_baseline_mV": 0,
+      "A_post_mV": 0,
+      "A_EPSP_percent": 0,
+      "A_projected_strength": 0,
+      "A_probes": 0,
+      "B_baseline_mV": 0,
+      "B_post_mV": 0,
+      "B_EPSP_percent": 0,
+      "B_projected_strength": 0,
+      "B_probes": 0,
+      "lags": 0,
+      "isi": 0
+    }
+  },
+  "page_errors": []
+}
